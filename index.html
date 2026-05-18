@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APEX | Premium Luxury Automotive & Hypercars</title>
+  <meta name="description" content="Welcome to APEX Automotive, the global pinnacle of hypercar engineering, luxury performance, and bespoke vehicle designs. Experience elite driving.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- site header navbar -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" id="logoLink">
+        <div class="logo-icon"></div>
+        <div class="brand-name">APEX<span>.</span></div>
+      </a>
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link" id="navHome">Home</a></li>
+          <li><a href="about.html" class="nav-link" id="navAbout">About</a></li>
+          <li><a href="services.html" class="nav-link" id="navServices">Services</a></li>
+          <li><a href="contact.html" class="nav-link" id="navContact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- main best car fix image (hero banner) -->
+  <main>
+    <section class="hero-banner" id="homeHero">
+      <!-- High-quality sunset supercar banner -->
+      <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=1600');" id="homeHeroBg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="hero-tagline">Engineered for the Elite</span>
+        <h1 class="hero-title">The Pinnacle of Speed &amp; Luxury</h1>
+        <p class="hero-description">Welcome to APEX. We craft bespoke hypercars that blend groundbreaking aerodynamics, hybrid powertrain innovation, and unparalleled luxury styling.</p>
+        <div style="margin-top: 2.5rem; display: flex; gap: 1.5rem; justify-content: center;">
+          <a href="#gallery" class="btn-gold" id="btnExplore">Explore Collection</a>
+          <a href="about.html" class="btn-outline" id="btnLearnMore">Learn Design</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- our gallery (6 containers) -->
+    <section class="gallery-section" id="gallery">
+      <div class="section-header">
+        <span class="section-subtitle">Exquisite Creations</span>
+        <h2 class="section-title">Our Premium Gallery</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Container 1: Porsche 911 GT3 style -->
+        <div class="gallery-card" id="galleryCard1">
+          <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&q=80&w=800" alt="APEX Valkyrie V12" class="gallery-img" loading="lazy">
+          <div class="gallery-overlay"></div>
+          <div class="gallery-info">
+            <span class="gallery-category">Limited Series</span>
+            <h3 class="gallery-car-title">Valkyrie V12</h3>
+            <div class="gallery-specs">
+              <span class="gallery-spec-item">⚡ 720 HP</span>
+              <span class="gallery-spec-item">⏱ 2.8s</span>
+              <span class="gallery-spec-item">✦ Active Aero</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Container 2: Ferrari Tributo style -->
+        <div class="gallery-card" id="galleryCard2">
+          <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&q=80&w=800" alt="APEX Tributo F8" class="gallery-img" loading="lazy">
+          <div class="gallery-overlay"></div>
+          <div class="gallery-info">
+            <span class="gallery-category">Supercar</span>
+            <h3 class="gallery-car-title">Tributo F8</h3>
+            <div class="gallery-specs">
+              <span class="gallery-spec-item">⚡ 800 HP</span>
+              <span class="gallery-spec-item">⏱ 2.6s</span>
+              <span class="gallery-spec-item">✦ V8 Twin-Turbo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Container 3: Mercedes AMG style -->
+        <div class="gallery-card" id="galleryCard3">
+          <img src="images/mercedes_amg.png" alt="APEX AMG GT-R" class="gallery-img" loading="lazy">
+          <div class="gallery-overlay"></div>
+          <div class="gallery-info">
+            <span class="gallery-category">V8 Biturbo</span>
+            <h3 class="gallery-car-title">AMG GT-R</h3>
+            <div class="gallery-specs">
+              <span class="gallery-spec-item">⚡ 585 HP</span>
+              <span class="gallery-spec-item">⏱ 3.6s</span>
+              <span class="gallery-spec-item">✦ Active Aero</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Container 4: Corvette / Aston style -->
+        <div class="gallery-card" id="galleryCard4">
+          <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=800" alt="APEX Heritage GT" class="gallery-img" loading="lazy">
+          <div class="gallery-overlay"></div>
+          <div class="gallery-info">
+            <span class="gallery-category">Grand Tourer</span>
+            <h3 class="gallery-car-title">Heritage GT</h3>
+            <div class="gallery-specs">
+              <span class="gallery-spec-item">⚡ 650 HP</span>
+              <span class="gallery-spec-item">⏱ 3.2s</span>
+              <span class="gallery-spec-item">✦ Classic Styling</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Container 5: Audi R8 style -->
+        <div class="gallery-card" id="galleryCard5">
+          <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&q=80&w=800" alt="APEX Stealth R8" class="gallery-img" loading="lazy">
+          <div class="gallery-overlay"></div>
+          <div class="gallery-info">
+            <span class="gallery-category">Track Edition</span>
+            <h3 class="gallery-car-title">Stealth R8</h3>
+            <div class="gallery-specs">
+              <span class="gallery-spec-item">⚡ 610 HP</span>
+              <span class="gallery-spec-item">⏱ 3.0s</span>
+              <span class="gallery-spec-item">✦ Quattro AWD</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Container 6: BMW M4 style -->
+        <div class="gallery-card" id="galleryCard6">
+          <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&q=80&w=800" alt="APEX Grand Coupe" class="gallery-img" loading="lazy">
+          <div class="gallery-overlay"></div>
+          <div class="gallery-info">
+            <span class="gallery-category">Luxury Coupe</span>
+            <h3 class="gallery-car-title">Grand Coupe</h3>
+            <div class="gallery-specs">
+              <span class="gallery-spec-item">⚡ 510 HP</span>
+              <span class="gallery-spec-item">⏱ 3.5s</span>
+              <span class="gallery-spec-item">✦ Daily Elite</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- premium brand footer -->
+  <footer class="site-footer" id="siteFooter">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="footer-info">
+          <a href="index.html" class="brand-logo">
+            <div class="logo-icon"></div>
+            <div class="brand-name">APEX<span>.</span></div>
+          </a>
+          <p class="footer-info-desc">APEX Automotive is the ultimate destination for luxury hypercars, performance engineering, and state-of-the-art designs. Redefine your boundaries of speed.</p>
+        </div>
+        <div class="footer-links-group">
+          <div class="footer-list-col">
+            <h4 class="footer-list-title">Explore</h4>
+            <ul class="footer-list">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="about.html" class="footer-link">About APEX</a></li>
+              <li><a href="services.html" class="footer-link">Our Services</a></li>
+              <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-list-col">
+            <h4 class="footer-list-title">Global Hubs</h4>
+            <ul class="footer-list">
+              <li><a href="contact.html" class="footer-link">Monaco Atelier</a></li>
+              <li><a href="contact.html" class="footer-link">London HQ</a></li>
+              <li><a href="contact.html" class="footer-link">Tokyo Studio</a></li>
+              <li><a href="contact.html" class="footer-link">Silicon Valley</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 APEX Luxury Automotive Inc. All Rights Reserved. Crafted with absolute excellence.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="YouTube">
+            <svg viewBox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.518 0-9.388.507a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.87.507 9.388.507 9.388.507s7.518 0 9.388-.507a3.003 3.003 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Twitter">
+            <svg viewBox="0 0 24 24"><path d="M24 4.557a9.83 9.83 0 0 1-2.828.775 4.932 4.932 0 0 0 2.165-2.724 9.864 9.864 0 0 1-3.127 1.195 4.916 4.916 0 0 0-3.579-1.547 4.914 4.914 0 0 0-4.91 4.917c0 .385.043.76.127 1.122C7.693 8.098 4.084 6.15 1.663 3.184a4.911 4.911 0 0 0-.666 2.47c0 1.708.87 3.215 2.19 4.098a4.903 4.903 0 0 1-2.228-.616v.062a4.923 4.923 0 0 0 3.946 4.827 4.996 4.996 0 0 1-2.212.085 4.936 4.936 0 0 0 4.604 3.417 9.867 9.867 0 0 1-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 0 0 7.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0 0 24 4.557z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
