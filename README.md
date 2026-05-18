@@ -19,6 +19,8 @@ The purpose of this project is to improve frontend web development skills and cr
 🛠️ Technologies Used
 HTML5
 CSS3
+
+
 📂 Project Structure
 APEX-CAR/
 │
@@ -30,6 +32,8 @@ APEX-CAR/
 │   └── car3.jpg
 │
 └── README.md
+
+
 
 📸 Website Preview
 Home Page
